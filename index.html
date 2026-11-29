@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="2026.11.29 婚禮音控台實戰：四小時、十一個對話，用豆包工作把一張手寫歌單做成一整套能上場的婚禮歌單。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="婚禮現場，我讓豆包接管歌單">
+<meta property="og:description" content="四小時、十一個對話，一套能上場的婚禮歌單。">
+<meta property="og:image" content="media/poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<title>婚禮現場，我讓豆包接管歌單｜豆包工作徵稿</title>
+<style>
+  :root{
+    --bg:#F6F1E8; --card:#FFFDF8; --ink:#1E1C1A; --body:#4A443A;
+    --muted:#8A7E6C; --amber:#B07C34; --line:#E2D6C4;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:"PingFang TC","Helvetica Neue",system-ui,sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:880px;margin:0 auto;padding:0 26px}
+  .serif{font-family:"Songti TC","Songti SC",serif}
+
+  header{position:sticky;top:0;z-index:9;background:rgba(246,241,232,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:58px}
+  .brand{font-size:13px;letter-spacing:.28em;color:var(--amber)}
+  .toggle{border:1px solid var(--amber);background:transparent;color:var(--amber);font-size:13px;padding:5px 14px;border-radius:999px;cursor:pointer;letter-spacing:.08em}
+  .toggle:hover{background:var(--amber);color:#fff}
+
+  .hero{padding:72px 0 8px}
+  .kicker{font-size:12px;letter-spacing:.34em;color:var(--amber);margin-bottom:26px}
+  h1{font-size:clamp(34px,6.4vw,58px);line-height:1.24;letter-spacing:.01em;font-weight:700}
+  h1 em{font-style:normal;color:var(--amber)}
+  .lede{margin-top:26px;font-size:clamp(15px,2.4vw,18px);color:var(--body);max-width:44em}
+  .meta{margin-top:22px;font-size:13px;color:var(--muted);letter-spacing:.06em}
+
+  figure{margin:34px 0}
+  figure img{width:100%;display:block;border-radius:4px;max-height:74vh;object-fit:cover}
+  figcaption{margin-top:10px;font-size:12.5px;color:var(--muted)}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:46px 0}
+  .stat{background:var(--card);padding:20px 14px;text-align:center}
+  .stat b{display:block;font-size:clamp(22px,4vw,30px);color:var(--amber);font-weight:700;line-height:1.2}
+  .stat span{font-size:12px;color:var(--muted);letter-spacing:.06em}
+
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(23px,3.6vw,31px);line-height:1.4;margin-bottom:18px}
+  h2 .num{display:block;font-size:12px;letter-spacing:.3em;color:var(--amber);margin-bottom:12px}
+  p{font-size:16px;color:var(--body);margin-bottom:16px}
+  strong{color:var(--ink)}
+
+  .tl{list-style:none;margin-top:26px}
+  .tl li{display:grid;grid-template-columns:76px 1fr auto;gap:14px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .tl time{color:var(--amber);font-variant-numeric:tabular-nums;font-size:14px}
+  .tl .tag{font-size:11.5px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 10px;white-space:nowrap}
+
+  .cards{display:grid;gap:18px;margin-top:26px}
+  .card{background:var(--card);border:1px solid var(--line);padding:24px 24px 20px}
+  .card .k{font-size:12px;letter-spacing:.22em;color:var(--amber);margin-bottom:10px}
+  .card h3{font-size:19px;margin-bottom:10px}
+  .card p{font-size:14.5px;margin:0;color:var(--body)}
+  .card img{width:100%;margin-top:16px;border:1px solid var(--line);max-height:560px;object-fit:cover;object-position:top}
+
+  .quote{border-left:3px solid var(--amber);padding:6px 0 6px 22px;margin:8px 0 0}
+  .quote p{font-size:clamp(17px,2.8vw,20px);color:var(--ink);line-height:1.75;margin:0}
+
+  .tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .tags span{font-size:13px;color:var(--amber);border:1px solid var(--amber);border-radius:999px;padding:4px 14px}
+
+  footer{padding:44px 0 70px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+  footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  .vidbox{position:relative;margin:30px auto 12px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#0b0b0c;box-shadow:0 18px 40px rgba(0,0,0,.08)}
+  .vidbox video{display:block;width:100%;height:auto;max-height:78vh;background:#0b0b0c}
+  .vidmeta{font-size:12.5px;color:var(--muted);margin-bottom:30px;text-align:center}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:6px}
+  .gallery img{width:100%;display:block;border:1px solid var(--line);border-radius:10px;background:#fff}
+  @media(max-width:640px){
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .tl li{grid-template-columns:60px 1fr;row-gap:4px}
+    .tl .tag{grid-column:2}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <div class="brand">豆包工作 · 徵稿</div>
+    <button class="toggle" id="langBtn">简体版</button>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <div class="kicker">WEDDING · AI ENABLEMENT</div>
+    <h1 class="serif"><span class="tx" data-simp="婚礼现场，">婚禮現場，</span><br><span class="tx" data-simp="我让豆包">我讓豆包</span><em><span class="tx" data-simp="接管歌单">接管歌單</span></em></h1>
+    <p class="lede tx" data-simp="2026 年 11 月 29 日，上午十一點到下午三點。一場婚禮、十一張手寫歌單的期待、十一個對話，和一套當天就要上場的歌單。">2026 年 11 月 29 日，上午十一點到下午三點。一場婚禮、十一張手寫歌單的期待、十一個對話，和一套當天就要上場的歌單。</p>
+    <div class="meta">2026.11.29 · 11:00–15:00 · 婚禮音控台</div>
+  </div>
+
+  <figure>
+    <img src="assets/scene_desk.jpg" alt="婚禮音控台，筆電開著豆包工作">
+    <figcaption class="tx" data-simp="婚礼音控台：笔电上开着豆包工作，手机压在调音台边 © 陈浩玮">婚禮音控台：筆電上開著豆包工作，手機壓在調音台邊 © 陳浩瑋</figcaption>
+  </figure>
+
+  <div class="stats">
+    <div class="stat"><b>11</b><span class="tx" data-simp="个对话">個對話</span></div>
+    <div class="stat"><b>4</b><span class="tx" data-simp="小时">小時</span></div>
+    <div class="stat"><b>1</b><span class="tx" data-simp="套能上场歌单">套能上場歌單</span></div>
+    <div class="stat"><b>0</b><span class="tx" data-simp="次临场找档">次臨場找檔</span></div>
+  </div>
+
+  <section id="film">
+    <h2 class="serif"><span class="num">00 / 口播</span><span class="tx" data-simp="39 秒，讲完这四小时">39 秒，講完這四小時</span></h2>
+    <div class="vidbox">
+      <video controls playsinline preload="metadata" poster="media/poster.jpg">
+        <source src="media/speech.mp4" type="video/mp4">
+        <span class="tx" data-simp="你的浏览器不支持内嵌视频。">你的瀏覽器不支援內嵌影片。</span>
+      </video>
+    </div>
+    <p class="vidmeta tx" data-simp="口播短片 · 39 秒 · 1080×1920 · 已发布抖音，并在官网投稿中作为封面">口播短片 · 39 秒 · 1080×1920 · 已發布抖音，並在官網投稿中作為封面</p>
+  </section>
+
+  <section>
+    <h2 class="serif"><span class="num">01 / 起因</span><span class="tx" data-simp="一张手写歌单，四个小时的压力">一張手寫歌單，四個小時的壓力</span></h2>
+    <p class="tx" data-simp="新人把“这场婚礼要什么感觉”交给我。我不能只交出一张歌单，我要交出的是：每个段落都有对的歌、每首歌音量一致、换场时不会断。以前这些靠经验加体力，这次我想试试把后半段交给 AI。">新人把「這場婚禮要什麼感覺」交給我。我不能只交出一張歌單，我要交出的是：每個段落都有對的歌、每首歌音量一致、換場時不會斷。以前這些靠經驗加體力，這次我想試試把後半段交給 AI。</p>
+    <figure>
+      <img src="assets/scene_hand.jpg" alt="手上的手寫歌單與調音台">
+      <figcaption class="tx" data-simp="手上的手写歌单，与台面上的调音设备 © 陈浩玮">手上的手寫歌單，與檯面上的調音設備 © 陳浩瑋</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2 class="serif"><span class="num">02 / 過程</span><span class="tx" data-simp="十一个对话，一条流水线">十一個對話，一條流水線</span></h2>
+    <p class="tx" data-simp="从 11:01 克隆仓库开始，到 15:23 收尾，整个下午的每个动作都在对话里留下了痕迹。">從 11:01 克隆倉庫開始，到 15:23 收尾，整個下午的每個動作都在對話裡留下了痕跡。</p>
+    <ul class="tl">
+      <li><time>11:01</time><span class="tx" data-simp="克隆仓库，搭好素材底座">克隆倉庫，搭好素材底座</span><span class="tag tx" data-simp="工具">工具</span></li>
+      <li><time>11:15</time><span class="tx" data-simp="婚礼情歌推荐：按仪式段落分情绪">婚禮情歌推薦：按儀式段落分情緒</span><span class="tag tx" data-simp="选曲">選曲</span></li>
+      <li><time>11:48</time><span class="tx" data-simp="歌单文档化，按曲速重排">歌單文件化，按曲速重排</span><span class="tag tx" data-simp="歌单">歌單</span></li>
+      <li><time>11:50</time><span class="tx" data-simp="把 YouTube 音档拉回本地">把 YouTube 音檔拉回本地</span><span class="tag tx" data-simp="音档">音檔</span></li>
+      <li><time>11:55</time><span class="tx" data-simp="YouTube 歌曲推荐，补缺口">YouTube 歌曲推薦，補缺口</span><span class="tag tx" data-simp="选曲">選曲</span></li>
+      <li><time>12:42</time><span class="tx" data-simp="第二轮排序，收拢快慢节奏">第二輪排序，收攏快慢節奏</span><span class="tag tx" data-simp="歌单">歌單</span></li>
+      <li><time>13:04</time><span class="tx" data-simp="音量平衡与 EQ 匀衡">音量平衡與 EQ 勻衡</span><span class="tag tx" data-simp="音档">音檔</span></li>
+      <li><time>13:07</time><span class="tx" data-simp="在 GitHub 找音乐相关技能">在 GitHub 找音樂相關技能</span><span class="tag tx" data-simp="工具">工具</span></li>
+      <li><time>13:55</time><span class="tx" data-simp="部署 lumina-sfx，补现场音效">部署 lumina-sfx，補現場音效</span><span class="tag tx" data-simp="工具">工具</span></li>
+      <li><time>14:10</time><span class="tx" data-simp="继续找音乐，把空位填满">繼續找音樂，把空位填滿</span><span class="tag tx" data-simp="选曲">選曲</span></li>
+      <li><time>14:12</time><span class="tx" data-simp="部署 audio-mixing-mastering，做母带">部署 audio-mixing-mastering，做母帶</span><span class="tag tx" data-simp="工具">工具</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="serif"><span class="num">03 / 三个关键</span><span class="tx" data-simp="选完之后，才是真功夫">選完之後，才是真功夫</span></h2>
+    <div class="cards">
+      <div class="card">
+        <div class="k tx" data-simp="KEY 01 · 曲速">KEY 01 · 曲速</div>
+        <h3 class="tx" data-simp="按 BPM 排序，快慢歌不打架">按 BPM 排序，快慢歌不打架</h3>
+        <p class="tx" data-simp="迎宾、入场、交换戒指、敬酒、送客，每段情绪不同，BPM 也不该相同。让歌单文档化之后按曲速排列，场子才有呼吸。">迎賓、入場、交換戒指、敬酒、送客，每段情緒不同，BPM 也不該相同。讓歌單文件化之後按曲速排列，場子才有呼吸。</p>
+        <img src="assets/shot_1148.jpg" alt="按曲速排列的歌单截图">
+      </div>
+      <div class="card">
+        <div class="k tx" data-simp="KEY 02 · 响度">KEY 02 · 響度</div>
+        <h3 class="tx" data-simp="十几首歌，统一成一个响度">十幾首歌，統一成一個響度</h3>
+        <p class="tx" data-simp="不同年代、不同压片，直接连播就会忽大忽小。音量平衡加 EQ 匀衡，把十几首歌拉回同一条线，这是现场最容易被听出来的细节。">不同年代、不同壓片，直接連播就會忽大忽小。音量平衡加 EQ 勻衡，把十幾首歌拉回同一條線，這是現場最容易被聽出來的細節。</p>
+        <img src="assets/shot_1304.jpg" alt="音量平衡与 EQ 匀衡截图">
+      </div>
+      <div class="card">
+        <div class="k tx" data-simp="KEY 03 · 音效与母带">KEY 03 · 音效與母帶</div>
+        <h3 class="tx" data-simp="补上音效，再走一遍母带">補上音效，再走一遍母帶</h3>
+        <p class="tx" data-simp="进场、敬酒、抽奖需要不同的提示声与氛围垫。lumina-sfx 补音效，audio-mixing-mastering 做混音与母带，让整套歌单像同一张专辑。">進場、敬酒、抽獎需要不同的提示聲與氛圍墊。lumina-sfx 補音效，audio-mixing-mastering 做混音與母帶，讓整套歌單像同一張專輯。</p>
+        <img src="assets/shot_1355.jpg" alt="lumina-sfx 技能部署截图">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="serif"><span class="num">04 / 圖文</span><span class="tx" data-simp="六张图，一条流水线">六張圖，一條流水線</span></h2>
+    <p class="tx" data-simp="同一份内容做成图文卡，方便在手机上翻完：现场、时间线、三个关键，一页一页走过去。">同一份內容做成圖文卡，方便在手機上翻完：現場、時間線、三個關鍵，一頁一頁走過去。</p>
+    <div class="gallery">
+      <img loading="lazy" src="media/cards/01.jpg" alt="封面：婚禮現場，我讓豆包接管歌單">
+      <img loading="lazy" src="media/cards/02.jpg" alt="起因：一張手寫歌單，四個小時的壓力">
+      <img loading="lazy" src="media/cards/03.jpg" alt="過程：十一個對話，一條流水線">
+      <img loading="lazy" src="media/cards/04.jpg" alt="關鍵一：按 BPM 排序">
+      <img loading="lazy" src="media/cards/05.jpg" alt="關鍵二：音量平衡與 EQ 勻衡">
+      <img loading="lazy" src="media/cards/06.jpg" alt="關鍵三：音效與母帶">
+    </div>
+  </section>
+
+  <section>
+    <h2 class="serif"><span class="num">05 / 一句话</span><span class="tx" data-simp="AI 没有替我选歌">AI 沒有替我選歌</span></h2>
+    <div class="quote">
+      <p class="tx" data-simp="选歌是人的事：看新人眼神、看现场气氛。豆包接走的是选完歌之后，那些重复、琐碎、极耗神的工序——而这恰好是婚礼现场最没有余裕去做的部分。">選歌是人的事：看新人眼神、看現場氣氛。豆包接走的是選完歌之後，那些重複、瑣碎、極耗神的工序——而這恰好是婚禮現場最沒有餘裕去做的部分。</p>
+    </div>
+    <p style="margin-top:22px" class="tx" data-simp="四个小时后，我手上不是一堆散歌，而是一套能直接上场的歌单。下一次换场地，只要换歌单，流水线还在。">四小時後，我手上不是一堆散歌，而是一套能直接上場的歌單。下一次換場地，只要換歌單，流水線還在。</p>
+    <div class="tags">
+      <span>#豆包工作</span><span>#豆包工作入职礼</span><span>#自从我开始用豆包工作</span>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap row">
+    <div>豆包工作 · 徵稿活動 ｜ <span class="tx" data-simp="婚礼现场音频工作流">婚禮現場音頻工作流</span></div>
+    <div>2026.11.29 · © 陳浩瑋</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var simp = true, btn = document.getElementById('langBtn');
+  var nodes = [].slice.call(document.querySelectorAll('.tx'));
+  nodes.forEach(function(n){ n.setAttribute('data-trad', n.textContent); });
+  btn.addEventListener('click', function(){
+    simp = !simp;
+    nodes.forEach(function(n){
+      n.textContent = simp ? n.getAttribute('data-simp') : n.getAttribute('data-trad');
+    });
+    document.documentElement.lang = simp ? 'zh-Hans' : 'zh-Hant';
+    btn.textContent = simp ? '繁體版' : '简体版';
+  });
+})();
+</script>
+</body>
+</html>
